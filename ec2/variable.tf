@@ -30,6 +30,12 @@ variable "ingress_rules" {
   nullable = false
 }
 
+variable"instance_name"{
+  description="Name tag for the Jenkins EC2 instance."
+  type =string
+  default = "workshop-Jenkins"
+}
+
 variable "root_volume_size" {
   description = "Size of the root EBS volume in GB."
   type        = number
